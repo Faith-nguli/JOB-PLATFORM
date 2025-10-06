@@ -1,0 +1,194 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Faith Nkudle",
+      "email": "faith@example.com",
+      "password": "123456",
+      "role": "seeker",
+      "profile": {
+        "bio": "Passionate frontend developer looking for opportunities",
+        "skills": [
+          "React",
+          "JavaScript",
+          "Python",
+          "Bootstrap"
+        ]
+      }
+    },
+    {
+      "id": "2",
+      "name": "Tech Company",
+      "email": "employer@example.com",
+      "password": "123456",
+      "role": "employer",
+      "profile": {
+        "bio": "We build amazing web and mobile applications",
+        "skills": []
+      }
+    },
+    {
+      "id": "3",
+      "name": "Soft Ltd",
+      "email": "soft@example.com",
+      "password": "123456",
+      "role": "employer",
+      "profile": {
+        "bio": "Software solutions provider in Africa",
+        "skills": []
+      }
+    },
+    {
+      "id": "4",
+      "name": "Alex Kimani",
+      "email": "alex@example.com",
+      "password": "123456",
+      "role": "seeker",
+      "profile": {
+        "bio": "Backend developer with Flask and Django experience",
+        "skills": [
+          "Python",
+          "Flask",
+          "Django",
+          "SQLAlchemy"
+        ]
+      }
+    },
+    {
+      "id": "5951",
+      "name": "fay",
+      "email": "fay1@gmail.com",
+      "password": "pass123#",
+      "role": "seeker",
+      "profile": {
+        "bio": "",
+        "skills": []
+      }
+    },
+    {
+      "id": "f24a",
+      "name": "fay",
+      "email": "fay1@gmail.com",
+      "password": "123",
+      "role": "seeker",
+      "profile": {
+        "bio": "vvbhhhhgg",
+        "skills": [
+          "bhhnnh",
+          "bbbhhhh",
+          "bbhhh"
+        ]
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "id": "1",
+      "title": "Frontend Developer",
+      "company": "Tech Company",
+      "location": "Nairobi",
+      "industry": "IT",
+      "skills": [
+        "React",
+        "JavaScript",
+        "CSS"
+      ],
+      "description": "We are looking for a frontend developer with strong React skills.",
+      "postedBy": 2
+    },
+    {
+      "id": "2",
+      "title": "Backend Developer",
+      "company": "Soft Ltd",
+      "location": "Remote",
+      "industry": "Software",
+      "skills": [
+        "Python",
+        "Flask",
+        "SQLAlchemy"
+      ],
+      "description": "Work on APIs and backend systems.",
+      "postedBy": 3
+    },
+    {
+      "id": "3",
+      "title": "UI/UX Designer",
+      "company": "Creative Minds",
+      "location": "Mombasa",
+      "industry": "Design",
+      "skills": [
+        "Figma",
+        "AdobeXD",
+        "Sketch"
+      ],
+      "description": "Design intuitive user interfaces and experiences.",
+      "postedBy": 3
+    },
+    {
+      "id": "4",
+      "title": "Data Analyst",
+      "company": "Analytics Hub",
+      "location": "Nairobi",
+      "industry": "Analytics",
+      "skills": [
+        "Python",
+        "Pandas",
+        "SQL",
+        "PowerBI"
+      ],
+      "description": "Analyze datasets and generate business insights.",
+      "postedBy": 2
+    },
+    {
+      "id": "5",
+      "title": "Mobile App Developer",
+      "company": "AppWorks",
+      "location": "Kisumu",
+      "industry": "Mobile Development",
+      "skills": [
+        "Flutter",
+        "React Native",
+        "Dart"
+      ],
+      "description": "Develop Android and iOS mobile applications.",
+      "postedBy": 2
+    },
+    {
+      "id": "6",
+      "title": "Cloud Engineer",
+      "company": "CloudNet",
+      "location": "Remote",
+      "industry": "Cloud",
+      "skills": [
+        "AWS",
+        "Docker",
+        "Kubernetes"
+      ],
+      "description": "Manage cloud infrastructure and deployments.",
+      "postedBy": 3
+    }
+  ],
+  "applications": [
+    {
+      "id": "1",
+      "jobId": 1,
+      "userId": 1,
+      "resume": "resume-faith.pdf",
+      "coverLetter": "I am very interested in the frontend role and have strong React skills."
+    },
+    {
+      "id": "2",
+      "jobId": 2,
+      "userId": 4,
+      "resume": "resume-alex.pdf",
+      "coverLetter": "Passionate about backend development with Python and Flask."
+    },
+    {
+      "id": "edcc",
+      "jobId": 1,
+      "userId": "f24a",
+      "resume": "vvvvghhhhy",
+      "coverLetter": "ccxxcfggg"
+    }
+  ]
+}
