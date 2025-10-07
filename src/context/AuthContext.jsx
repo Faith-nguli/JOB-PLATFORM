@@ -1,4 +1,3 @@
-// src/context/AuthContext.jsx
 import React, { createContext, useEffect, useState } from "react";
 import { API_BASE } from "../config";
 
@@ -13,28 +12,33 @@ export function AuthProvider({ children }) {
     }
   });
 
+  // persist user in localStorage
   useEffect(() => {
     if (user) localStorage.setItem("user", JSON.stringify(user));
     else localStorage.removeItem("user");
   }, [user]);
 
+  // 🔹 LOGIN
   const login = async (email, password) => {
     const res = await fetch(
       `${API_BASE}/users?email=${encodeURIComponent(email)}&password=${encodeURIComponent(password)}`
     );
     const data = await res.json();
+
     if (!data || data.length === 0) {
       throw new Error("Invalid credentials");
     }
+
     setUser(data[0]);
     return data[0];
   };
 
+  // 🔹 LOGOUT
   const logout = () => {
     setUser(null);
-    // ❌ no navigate here, let components redirect after logout
   };
 
+  // 🔹 REGISTER
   const register = async (payload) => {
     const check = await fetch(
       `${API_BASE}/users?email=${encodeURIComponent(payload.email)}`
@@ -55,25 +59,40 @@ export function AuthProvider({ children }) {
     return newUser;
   };
 
-  const updateProfile = async (id, patch) => {
-    const res = await fetch(`${API_BASE}/users/${id}`, {
+  // 🔹 UPDATE PROFILE
+  const updateProfile = async (id, data) => {
+    const res = await fetch(`http://localhost:8000/users/${id}`, {
       method: "PATCH",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(patch),
+      body: JSON.stringify(data),
     });
 
-    if (!res.ok) throw new Error("Update failed");
+    if (!res.ok) {
+      throw new Error(`Failed to update profile: ${res.status}`);
+    }
 
-    const updated = await res.json();
-    setUser(updated);
-    return updated;
+    const updatedUser = await res.json();
+
+    // merge old + new user data
+    setUser((prev) => ({ ...prev, ...updatedUser }));
+
+    return updatedUser;
   };
 
+  // 🔹 ROLE CHECK
   const isEmployer = () => user?.role === "employer";
 
   return (
     <AuthContext.Provider
-      value={{ user, login, logout, register, updateProfile, isEmployer }}
+      value={{
+        user,
+        login,
+        logout,
+        register,
+        updateProfile,
+        isEmployer,
+        setUser,
+      }}
     >
       {children}
     </AuthContext.Provider>

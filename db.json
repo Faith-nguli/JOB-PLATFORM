@@ -74,9 +74,20 @@
       "profile": {
         "bio": "vvbhhhhgg",
         "skills": [
-          "bhhnnh",
-          "bbbhhhh",
-          "bbhhh"
+          "bhhnnh"
+        ]
+      }
+    },
+    {
+      "id": "db29",
+      "name": "cutie",
+      "email": "cutiebaby@gmail.com",
+      "password": "1234",
+      "role": "employer",
+      "profile": {
+        "bio": "bbh",
+        "skills": [
+          "nnnj"
         ]
       }
     }
@@ -166,6 +177,38 @@
       ],
       "description": "Manage cloud infrastructure and deployments.",
       "postedBy": 3
+    },
+    {
+      "id": "cc2d",
+      "title": "Content Creator",
+      "company": "WordFlow Media",
+      "location": "Nakuru",
+      "industry": "Media & Publishing",
+      "skills": [
+        "Copywriting",
+        "SEO",
+        "Research",
+        "Editing",
+        "Communication"
+      ],
+      "description": "Craft engaging articles and marketing content for blogs and social media. Strong writing and research skills are required.",
+      "postedBy": "db29"
+    },
+    {
+      "id": "6a88",
+      "title": "DevOps Engineer",
+      "company": "ScaleOps Ltd.",
+      "location": "kericho",
+      "industry": "Cloud & Automation",
+      "skills": [
+        "AWS",
+        "CI/CD",
+        "Docker",
+        "Kubernetes",
+        "Linux"
+      ],
+      "description": "Automate infrastructure and deployment pipelines. You’ll work with developers to improve system reliability and scalability.",
+      "postedBy": "db29"
     }
   ],
   "applications": [
@@ -189,6 +232,13 @@
       "userId": "f24a",
       "resume": "vvvvghhhhy",
       "coverLetter": "ccxxcfggg"
+    },
+    {
+      "id": "ace3",
+      "jobId": 1,
+      "userId": "f24a",
+      "resume": "bbnhnnhbhh",
+      "coverLetter": "bvvvfdsedrf"
     }
   ]
 }

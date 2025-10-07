@@ -10,6 +10,9 @@ import Profile from "./pages/Profile";
 import PostJob from "./pages/PostJob";
 import MyApplications from "./pages/MyApplications";
 import ProtectedRoute from "./components/ProtectedRoute";
+import JobForm from "./pages/JobForm";
+
+import MyJobs from "./pages/MyJobs";
 
 export default function App() {
   return (
@@ -24,7 +27,9 @@ export default function App() {
           <Route path="/profile/:id" element={<ProtectedRoute><Profile /></ProtectedRoute>} />
           <Route path="/post-job" element={<ProtectedRoute><PostJob /></ProtectedRoute>} />
           <Route path="/my-applications" element={<ProtectedRoute><MyApplications /></ProtectedRoute>} />
-        </Routes>
+          <Route path="/post-job" element={<JobForm />} />
+          <Route path="/my-jobs" element={<MyJobs />} />
+          </Routes>
       </div>
     </>
   );
